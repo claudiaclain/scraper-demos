@@ -1,0 +1,26 @@
+{
+  "name": "scraper-demos",
+  "version": "1.0.0",
+  "description": "Web scraping portfolio demos using Node.js, axios, and cheerio",
+  "main": "index.js",
+  "scripts": {
+    "hn": "node hn-scraper.js",
+    "quotes": "node quotes-scraper.js",
+    "products": "node products-scraper.js",
+    "jobs": "node job-scraper.js"
+  },
+  "keywords": [
+    "web-scraping",
+    "cheerio",
+    "axios",
+    "nodejs",
+    "portfolio"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "axios": "^1.6.0",
+    "cheerio": "^1.0.0",
+    "minimist": "^1.2.8"
+  }
+}
